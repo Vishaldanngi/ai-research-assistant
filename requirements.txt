@@ -1,0 +1,7 @@
+langgraph
+requests
+beautifulsoup4
+wikipedia
+arxiv
+networkx
+python-dotenv
